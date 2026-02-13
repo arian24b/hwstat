@@ -1,0 +1,15 @@
+[Unit]
+Description=HWStat Battery Manager
+After=multi-user.target
+Wants=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/hwstat battery run
+Restart=always
+RestartSec=10
+User=root
+Environment=RUST_BACKTRACE=1
+
+[Install]
+WantedBy=multi-user.target

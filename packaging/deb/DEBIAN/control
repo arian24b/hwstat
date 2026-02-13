@@ -1,0 +1,8 @@
+Package: hwstat
+Version: __VERSION__
+Section: utils
+Priority: optional
+Architecture: __ARCH__
+Maintainer: hwstat <noreply@invalid>
+Depends: libc6, systemd
+Description: Lightweight system stats and battery manager

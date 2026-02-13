@@ -1,0 +1,5 @@
+[battery]
+max_charge = 80
+min_charge = 20
+interval_secs = 60
+lock_secs = 900
